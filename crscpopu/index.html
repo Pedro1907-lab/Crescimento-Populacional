@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crescimento Populacional</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Crescimento Populacional</h1>
+
+        <div class="form-group">
+            <label for="txtanoinicial">Ano Inicial</label>
+            <input type="number" id="txtanoinicial">
+
+            <label for="txtpopulacao">População Inicial</label>
+            <input type="number" id="txtpopulacao">
+
+            <label for="txttaxa">Taxa de Crescimento (%)</label>
+            <input type="number" id="txttaxa">
+
+            <label for="txtanofinal">Ano Final</label>
+            <input type="number" id="txtanofinal">
+
+            <button class="btn-calcular" onclick="crescimentoPopulacional()">
+                Calcular
+            </button>
+        </div>
+
+        <table id="tabelaresultado">
+            <thead>
+                <tr>
+                    <th>Ano</th>
+                    <th>População</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="scriptcrscpopu.js"></script>
+</body>
+</html>
